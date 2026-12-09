@@ -1,12 +1,11 @@
 ---
-title: 测试内容333
-published: 1970-01-01
-description: 测试内容333
-tags: [示例, 视频, Firefly]
+title: 我的第一篇博客文章
+published: 2023-09-09
+description: 这是我新 Astro 博客的第一篇文章。
+image: ./cover.jpg
+tags: [前端, 开发]
 category: 文章示例
-slug: video
-series: "Firefly 功能示例"
-seriesOrder: 5
+draft: false
 ---
 
-测试内容333
+测试内容3の3
